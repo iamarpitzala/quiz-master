@@ -1,4 +1,5 @@
-.env
 logs/
 mysql_data/
 redis_data/
+config.bat
+node_modules
