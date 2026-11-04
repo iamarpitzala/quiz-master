@@ -1,13 +1,11 @@
-{
+﻿{
   "version": "2.0.0",
   "tasks": [
     {
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": [
-        "./api-gateway/internal/routes/v1/public/fonts/fa-brand-400.orc"
-      ],
+      "args": ["./api-gateway/internal/routes/v1/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
